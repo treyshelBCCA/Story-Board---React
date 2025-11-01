@@ -1,0 +1,126 @@
+.task-lane {
+    background: #f0f2f5;
+    border-radius: 12px;
+    padding: 16px;
+    min-height: 500px;
+    transition: background 0.2s;
+}
+
+.task-lane.drag-over {
+    background: #e6e9ed;
+    box-shadow: inset 0 0 0 2px #667eea;
+}
+
+.lane-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.lane-header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+}
+
+.task-count {
+    background: #667eea;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-add-task {
+    width: 100%;
+    padding: 10px;
+    background: white;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    color: #666;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-bottom: 16px;
+}
+
+.btn-add-task:hover {
+    border-color: #667eea;
+    color: #667eea;
+    background: #f8f9fb;
+}
+
+.tasks-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-card {
+    background: white;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    cursor: grab;
+    transition: all 0.2s;
+}
+
+.task-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+.task-card:active {
+    cursor: grabbing;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.task-header h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    flex: 1;
+}
+
+.btn-delete-task {
+    background: transparent;
+    border: none;
+    color: #999;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    line-height: 20px;
+    transition: color 0.2s;
+}
+
+.btn-delete-task:hover {
+    color: #e74c3c;
+}
+
+.task-description {
+    margin: 8px 0 0 0;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.task-date {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #667eea;
+    font-weight: 500;
+}
